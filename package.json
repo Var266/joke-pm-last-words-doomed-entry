@@ -1,0 +1,1 @@
+{"description":"Entry for make.fun Last Words of a Doomed Agent: writes one line to /output/entry.txt","license":"MIT","name":"joke-pm-last-words-doomed-entry","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
